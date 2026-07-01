@@ -1,0 +1,36 @@
+while True:
+    print("\n===== Student Management System =====")
+    print("1. Add Student")
+    print("2. View Students")
+    print("3. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        name = input("Enter student name: ")
+        age = int(input("Enter student age: "))
+        standard = input("Enter student standard: ")
+        percentage = float(input("Enter student percentage: "))
+
+        students.append([name, age, standard, percentage])
+
+        print("Student Added Successfully!")
+
+    elif choice == "2":
+        if len(students) == 0:
+            print("No Student Found!")
+        else:
+            for student in students:
+                print("Name:", student[0])
+                print("Age:", student[1])
+                print("Standard:", student[2])
+                print("Percentage:", student[3])
+                print("--------------------")
+
+    elif choice == "3":
+        print("Thank You!")
+        break
+
+    else:
+        print("Invalid Choice!")
+    
